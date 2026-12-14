@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #555;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+.Buttons{
+    display: flex;
+    gap: 70px;
+    margin-left: 50px;
+}
+#currentNumber{
+    text-align: center;
+    font-size: 50px;
+}
+.details{
+    border: 1px solid black;
+    width: 300px;
+    height: 250px;
+}
+#heading2,#paragraph{
+    text-align: center;
+}
+#Generates{
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    padding: 15px;
+
+}
+#Resets{
+    background-color:transparent;
+    color: white;
+    border-radius: 15px;
+    padding: 10px;
+    
+}
